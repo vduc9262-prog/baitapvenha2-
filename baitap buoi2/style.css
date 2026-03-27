@@ -1,0 +1,22 @@
+
+body{
+    background-color:aqua;
+
+}
+.container {
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    height: 500px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.formone{
+   text-align: left;margin-left: 10px;
+
+}
+
+table{
+    background-color: aliceblue;
+}
